@@ -1,23 +1,9 @@
-# SEREN - Smart Emergency Resource Exchange
+<p align="center">
+  <picture><img src="c-banner.svg" alt="C Projects banner" width="100%"></picture>
+</p>
 
-A C project for smart emergency resource exchange (SEREN).
+# C Projects
 
-## Concepts Used
-- Array
-- Linked List
-- Traversal
-- Linear Search
-- Bubble Sort
-- Graph
-- Tree
+All of my C projects will be kept here.
 
-## File
-- SEREN 2.0.c
-
-## Run
-gcc "SEREN 2.0.c" -o seren
-./seren
-
-## Author
-
-[mdsadmaun-sami](https://github.com/mdsadmaun-sami)
+**Md. Sad Maun Sami** · [@mdsadmaun-sami](https://github.com/mdsadmaun-sami)
